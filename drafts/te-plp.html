@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Antennas - TE Connectivity</title>
+    <link rel="canonical" href="https://www.aemshop.net/">
+    <meta name="description" content="Use this template repository as the starting point for new AEM+Commerce projects.">
+    <meta property="og:title" content="Home | AEM+Commerce Boilerplate">
+    <meta property="og:description" content="Use this template repository as the starting point for new AEM+Commerce projects.">
+    <meta property="og:url" content="https://www.aemshop.net/">
+    <meta property="og:image" content="https://www.aemshop.net/media_1b6ab8fa5166c1d9ab57a109f4f97b8e950a3ed84.png?width=1200&#x26;format=pjpg&#x26;optimize=medium">
+    <meta property="og:image:secure_url" content="https://www.aemshop.net/media_1b6ab8fa5166c1d9ab57a109f4f97b8e950a3ed84.png?width=1200&#x26;format=pjpg&#x26;optimize=medium">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Home | AEM+Commerce Boilerplate">
+    <meta name="twitter:description" content="Use this template repository as the starting point for new AEM+Commerce projects.">
+    <meta name="twitter:image" content="https://www.aemshop.net/media_1b6ab8fa5166c1d9ab57a109f4f97b8e950a3ed84.png?width=1200&#x26;format=pjpg&#x26;optimize=medium">
+    <meta name="google-site-verification" content="jmyV1ZP4RfLycUdszwCX8FuZggry86wUVj94831rScw">
+    <meta
+  http-equiv="Content-Security-Policy"
+  content="script-src 'nonce-aem' 'strict-dynamic' 'unsafe-inline' http: https:; base-uri 'self'; object-src 'none';"
+  move-to-http-header="true"
+>
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<script nonce="aem" type="speculationrules">
+    {
+        "prerender": [{
+            "where": {
+                "href_matches": "/*"
+            },
+            "eagerness": "moderate"
+        }]
+    }
+</script>
+<script nonce="aem" type="importmap">
+    {
+        "imports": {
+            "@dropins/storefront-account/": "/scripts/__dropins__/storefront-account/",
+            "@dropins/storefront-auth/": "/scripts/__dropins__/storefront-auth/",
+            "@dropins/storefront-cart/": "/scripts/__dropins__/storefront-cart/",
+            "@dropins/storefront-checkout/": "/scripts/__dropins__/storefront-checkout/",
+            "@dropins/storefront-order/": "/scripts/__dropins__/storefront-order/",
+            "@dropins/storefront-payment-services/": "/scripts/__dropins__/storefront-payment-services/",
+            "@dropins/storefront-pdp/": "/scripts/__dropins__/storefront-pdp/",
+            "@dropins/storefront-recommendations/": "/scripts/__dropins__/storefront-recommendations/",
+            "@dropins/storefront-wishlist/": "/scripts/__dropins__/storefront-wishlist/",
+            "@dropins/storefront-personalization/": "/scripts/__dropins__/storefront-personalization/",
+            "@dropins/storefront-product-discovery/": "/scripts/__dropins__/storefront-product-discovery/",
+            "@dropins/tools/": "/scripts/__dropins__/tools/"
+        }
+    }
+</script>
+
+<link rel="stylesheet" href="/styles/styles.css" />
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" />
+<!-- TE actual stylesheets (extracted from saved te.com bundles); load AFTER styles.css so TE rules can cascade -->
+<link rel="stylesheet" href="/styles/te-real/product-detail.css" />
+
+<script nonce="aem" type="module">
+    if (!(HTMLScriptElement.supports?.('importmap'))) {
+        import('/scripts/__dropins__/tools/shims/importmap.js');
+    }
+</script>
+
+<script nonce="aem" src="/scripts/aem.js" type="module"></script>
+<script nonce="aem" src="/scripts/scripts.js" type="module"></script>
+<script nonce="aem" src="/scripts/commerce.js" type="module"></script>
+
+<link rel="modulepreload" href="/scripts/__dropins__/tools/lib/aem/configs.js" />
+<link rel="modulepreload" href="/scripts/initializers/index.js" />
+<link rel="modulepreload" href="/scripts/initializers/auth.js" />
+<link rel="modulepreload" href="/scripts/initializers/personalization.js" />
+<link rel="modulepreload" href="/scripts/__dropins__/storefront-auth/api.js" />
+<link rel="modulepreload" href="/scripts/__dropins__/tools/event-bus.js" />
+<link rel="modulepreload" href="/scripts/__dropins__/tools/fetch-graphql.js" />
+<link rel="modulepreload" href="/scripts/__dropins__/tools/initializer.js" />
+<link rel="modulepreload" href="/scripts/__dropins__/tools/preact.js" />
+<link rel="modulepreload" href="/scripts/__dropins__/tools/preact-compat.js" />
+<link rel="modulepreload" href="/scripts/__dropins__/tools/preact-hooks.js" />
+<link rel="modulepreload" href="/scripts/__dropins__/tools/components.js" />
+  <script nonce="aem">window.LiveReloadOptions={port:3000,host:location.hostname,https:false};</script><script nonce="aem" src="/__internal__/livereload.js"></script><meta property="hlx:proxyUrl" content="https://main--aem-boilerplate-commerce--hlxsites.aem.page/"></head>
+  <body>
+    <header></header>
+    <main>
+<div>
+  <div class="te-facet-bar"><div></div></div>
+</div>
+<div>
+  <div class="te-plp-toolbar"><div></div></div>
+</div>
+<div>
+  <div class="te-product-list-table"><div></div></div>
+</div>
+<div>
+  <div class="te-pagination"><div></div></div>
+</div>
+    </main>
+    <footer></footer>
+  </body>
+</html>
