@@ -1,0 +1,38 @@
+.te-samples {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 6px;
+  font-family: Avenir, 'Avenir Next', 'Helvetica Neue', Helvetica, Arial, sans-serif;
+}
+
+.te-samples .te-samples__cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 14px;
+  border: 1px solid #0066a1;
+  border-radius: 4px;
+  color: #0066a1;
+  font-size: 13px;
+  font-weight: 600;
+  text-decoration: none;
+  background: #fff;
+}
+
+.te-samples .te-samples__cta::before {
+  content: '\f290';
+  font-family: 'Font Awesome 6 Free';
+  font-weight: 900;
+  font-size: 13px;
+}
+
+.te-samples .te-samples__cta:hover {
+  background: #0066a1;
+  color: #fff;
+}
+
+.te-samples .te-samples__note {
+  font-size: 11px;
+  color: #777;
+}

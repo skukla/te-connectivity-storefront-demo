@@ -1,0 +1,119 @@
+.te-distributor {
+  border: 1px solid #ededee;
+  border-radius: 4px;
+  padding: 16px;
+  background: #fff;
+  font-family: Avenir, 'Avenir Next', 'Helvetica Neue', Helvetica, Arial, sans-serif;
+}
+
+.te-distributor .te-distributor__heading {
+  margin: 0 0 12px;
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  color: #333;
+}
+
+.te-distributor .te-distributor__region {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 12px;
+}
+
+.te-distributor .te-distributor__region select {
+  padding: 6px 10px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  background: #fff;
+  font-size: 14px;
+}
+
+.te-distributor .te-distributor__see-all {
+  font-size: 13px;
+  color: #0066a1;
+  text-decoration: none;
+}
+
+.te-distributor .te-distributor__see-all:hover {
+  text-decoration: underline;
+}
+
+.te-distributor .te-distributor__table {
+  display: grid;
+  grid-template-columns: 1fr auto auto auto;
+  gap: 0;
+  border-top: 1px solid #e0e0e0;
+}
+
+.te-distributor .te-distributor__row {
+  display: contents;
+}
+
+.te-distributor .te-distributor__row .te-distributor__cell {
+  padding: 10px 8px;
+  border-bottom: 1px solid #f0f0f0;
+  font-size: 14px;
+  display: flex;
+  align-items: center;
+}
+
+.te-distributor .te-distributor__row--header .te-distributor__cell {
+  font-size: 12px;
+  font-weight: 600;
+  color: #666;
+  text-transform: uppercase;
+  letter-spacing: 0.4px;
+  border-bottom: 1px solid #ccc;
+}
+
+.te-distributor .te-distributor__name {
+  font-weight: 700;
+  text-transform: uppercase;
+  color: #222;
+}
+
+.te-distributor .te-distributor__stock {
+  color: #555;
+  justify-self: end;
+}
+
+.te-distributor .te-distributor__price {
+  font-weight: 600;
+  color: #222;
+  justify-self: end;
+  padding-left: 16px !important;
+}
+
+.te-distributor .te-distributor__cta-cell {
+  padding-left: 16px !important;
+}
+
+.te-distributor .te-distributor__cta {
+  display: inline-block;
+  background: #0066a1;
+  color: #fff;
+  padding: 6px 16px;
+  border-radius: 4px;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.4px;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.te-distributor .te-distributor__cta:hover {
+  background: #3db7e4;
+}
+
+.te-distributor .te-distributor__more {
+  display: inline-block;
+  margin-top: 12px;
+  font-size: 13px;
+  color: #0066a1;
+  text-decoration: none;
+}
+
+.te-distributor .te-distributor__more:hover {
+  text-decoration: underline;
+}

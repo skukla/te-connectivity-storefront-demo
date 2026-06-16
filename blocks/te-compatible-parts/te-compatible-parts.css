@@ -1,0 +1,126 @@
+.te-compatible-parts {
+  background: #f7f7f7;
+  font-family: Avenir, 'Avenir Next', 'Helvetica Neue', Helvetica, Arial, sans-serif;
+  margin: 0 0 12px;
+  padding: 24px;
+}
+
+.te-compatible-parts .te-compatible-parts__title {
+  font-size: 24px;
+  font-weight: 300;
+  color: #3f4348;
+  margin: 0 0 16px;
+  letter-spacing: 0;
+}
+
+.te-compatible-parts .te-compatible-parts__filter {
+  font-size: 13px;
+  color: #0066a1;
+  text-decoration: none;
+  font-weight: 600;
+  align-self: flex-end;
+  margin-bottom: 8px;
+}
+
+.te-compatible-parts .te-compatible-parts__filter:hover {
+  color: #3db7e4;
+  text-decoration: underline;
+}
+
+.te-compatible-parts .te-compatible-parts__card {
+  background: #fff;
+  border: none;
+  border-radius: 0;
+  padding: 16px 24px;
+  display: flex;
+  flex-direction: column;
+}
+
+.te-compatible-parts .te-compatible-parts__list {
+  display: block;
+}
+
+.te-compatible-parts .te-compatible-parts__row {
+  display: grid;
+  grid-template-columns: 80px 1fr auto auto;
+  gap: 16px;
+  align-items: center;
+  padding: 12px 0;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.te-compatible-parts .te-compatible-parts__row:last-child {
+  border-bottom: none;
+}
+
+.te-compatible-parts .te-compatible-parts__thumb {
+  width: 70px;
+  height: 70px;
+  background: #f7f7f7;
+  border: 1px solid #ececec;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 6px;
+  box-sizing: border-box;
+}
+
+.te-compatible-parts .te-compatible-parts__thumb img {
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+}
+
+.te-compatible-parts .te-compatible-parts__category {
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  color: #666;
+  text-transform: uppercase;
+  margin-bottom: 2px;
+}
+
+.te-compatible-parts .te-compatible-parts__sku {
+  font-size: 14px;
+  font-weight: 600;
+  color: #0066a1;
+  margin-bottom: 2px;
+}
+
+.te-compatible-parts .te-compatible-parts__description {
+  font-size: 13px;
+  color: #555;
+}
+
+.te-compatible-parts .te-compatible-parts__meta {
+  text-align: right;
+  font-size: 13px;
+}
+
+.te-compatible-parts .te-compatible-parts__price {
+  color: #222;
+  font-weight: 500;
+}
+
+.te-compatible-parts .te-compatible-parts__stock {
+  color: #2a8c4a;
+  font-size: 12px;
+  margin-top: 2px;
+}
+
+.te-compatible-parts .te-compatible-parts__cta {
+  display: inline-block;
+  background: #0066a1;
+  color: #fff;
+  padding: 8px 18px;
+  border-radius: 4px;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.4px;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.te-compatible-parts .te-compatible-parts__cta:hover {
+  background: #3db7e4;
+}

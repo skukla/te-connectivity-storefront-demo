@@ -1,0 +1,120 @@
+.te-product-tabs {
+  font-family: Avenir, 'Avenir Next', 'Helvetica Neue', Helvetica, Arial, sans-serif;
+  background: #fff;
+  border: 1px solid #ededee;
+  border-radius: 4px;
+  margin: 0 0 12px;
+}
+
+.te-product-tabs .te-product-tabs__tab-bar {
+  display: flex;
+  background: #fff;
+  padding: 0;
+  gap: 0;
+  list-style: none;
+  margin: 0;
+}
+
+.te-product-tabs .te-product-tabs__tab-bar > li {
+  display: inline-flex;
+  margin: 0;
+  padding: 0;
+}
+
+.te-product-tabs .te-product-tabs__tab {
+  background: transparent;
+  border: none;
+  border-right: 1px solid #ededee;
+  padding: 0 28px;
+  height: 48px;
+  display: inline-flex;
+  align-items: center;
+  font-size: 14px;
+  font-weight: 500;
+  color: #0066a1;
+  cursor: pointer;
+  position: relative;
+  font-family: inherit;
+  text-decoration: none;
+}
+
+.te-product-tabs .te-product-tabs__tab > span {
+  padding: 0;
+}
+
+.te-product-tabs .te-product-tabs__tab:hover {
+  background: #fff;
+}
+
+.te-product-tabs .te-product-tabs__tab.is-active {
+  background: #fff;
+  color: #3f4348;
+  font-weight: 700;
+}
+
+.te-product-tabs .te-product-tabs__tab.is-active::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 3px;
+  background: #0066a1;
+}
+
+.te-product-tabs .te-product-tabs__panels {
+  padding: 16px;
+}
+
+.te-product-tabs .te-product-tabs__panel {
+  display: none;
+}
+
+.te-product-tabs .te-product-tabs__panel.is-active {
+  display: block;
+}
+
+.te-product-tabs .te-product-tabs__row {
+  display: grid;
+  grid-template-columns: 200px 1fr;
+  gap: 16px;
+  padding: 12px 0;
+  border-bottom: 1px solid #f5f5f5;
+}
+
+.te-product-tabs .te-product-tabs__row:last-child {
+  border-bottom: none;
+}
+
+.te-product-tabs .te-product-tabs__row-title {
+  font-size: 13px;
+  font-weight: 600;
+  color: #333;
+}
+
+.te-product-tabs .te-product-tabs__row-list {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.te-product-tabs .te-product-tabs__item {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  font-size: 13px;
+}
+
+.te-product-tabs .te-product-tabs__item-label {
+  color: #444;
+}
+
+.te-product-tabs .te-product-tabs__item-file {
+  color: #0066a1;
+  text-decoration: none;
+  font-size: 12px;
+}
+
+.te-product-tabs .te-product-tabs__item-file:hover {
+  text-decoration: underline;
+}

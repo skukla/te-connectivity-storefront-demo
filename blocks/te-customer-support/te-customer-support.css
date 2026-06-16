@@ -1,0 +1,67 @@
+.te-customer-support {
+  border: 1px solid #ededee;
+  border-radius: 4px;
+  padding: 16px;
+  background: #fff;
+  font-family: Avenir, 'Avenir Next', 'Helvetica Neue', Helvetica, Arial, sans-serif;
+}
+
+.te-customer-support .te-customer-support__heading {
+  margin: 0 0 4px;
+  font-size: 15px;
+  font-weight: 600;
+  color: #222;
+}
+
+.te-customer-support .te-customer-support__intro {
+  margin: 0 0 12px;
+  font-size: 13px;
+  color: #555;
+}
+
+.te-customer-support .te-customer-support__actions {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.te-customer-support .te-customer-support__action {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  height: 36px;
+  padding: 0 14px;
+  border: 1px solid #0066a1;
+  border-radius: 0;
+  text-decoration: none;
+  color: #0066a1;
+  font-size: 12px;
+  font-weight: 900;
+  letter-spacing: 0.4px;
+  background: #fff;
+  text-transform: uppercase;
+  transition: all 75ms ease-out;
+}
+
+.te-customer-support .te-customer-support__action:hover {
+  background: #0066a1;
+  color: #fff;
+}
+
+.te-customer-support .te-customer-support__action:hover .te-customer-support__icon {
+  color: #fff;
+}
+
+.te-customer-support .te-customer-support__icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 22px;
+  height: 22px;
+  font-size: 16px;
+  color: #0066a1;
+}
+
+.te-customer-support .te-customer-support__label {
+  flex: 1;
+}

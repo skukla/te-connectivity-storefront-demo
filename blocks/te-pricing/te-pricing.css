@@ -1,0 +1,75 @@
+.te-pricing {
+  border: 1px solid #ededee;
+  border-radius: 4px;
+  padding: 16px;
+  background: #fff;
+  font-family: Avenir, 'Avenir Next', 'Helvetica Neue', Helvetica, Arial, sans-serif;
+  margin-bottom: 12px;
+}
+
+.te-pricing .te-pricing__shipping {
+  font-size: 12px;
+  color: #2a8c4a;
+  margin-bottom: 12px;
+}
+
+.te-pricing .te-pricing__list {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  margin-bottom: 12px;
+}
+
+.te-pricing .te-pricing__list-label {
+  font-size: 14px;
+  color: #3f4348;
+  font-weight: 400;
+}
+
+.te-pricing .te-pricing__list-value {
+  font-size: 28px;
+  font-weight: 400;
+  color: #e98300;
+}
+
+.te-pricing .te-pricing__note {
+  font-size: 12px;
+  color: #747678;
+  margin: 0 0 12px;
+  line-height: 1.4;
+}
+
+.te-pricing .te-pricing__tier-wrap {
+  display: grid;
+  grid-template-columns: 1fr auto auto;
+  border-top: 1px solid #ececec;
+}
+
+.te-pricing .te-pricing__tier-row {
+  display: contents;
+}
+
+.te-pricing .te-pricing__tier-row .te-pricing__tier-cell {
+  padding: 8px 6px;
+  border-bottom: 1px solid #f5f5f5;
+  font-size: 12px;
+  color: #333;
+  display: flex;
+  align-items: center;
+}
+
+.te-pricing .te-pricing__tier-row--header .te-pricing__tier-cell {
+  font-size: 11px;
+  text-transform: uppercase;
+  font-weight: 600;
+  color: #666;
+  border-bottom: 1px solid #ccc;
+  letter-spacing: 0.4px;
+}
+
+.te-pricing .te-pricing__tier-cell--price {
+  font-weight: 600;
+  color: #222;
+  justify-self: end;
+  padding-left: 16px !important;
+}

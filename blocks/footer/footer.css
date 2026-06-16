@@ -1,0 +1,140 @@
+/*
+ * TE-flavored static footer styling.
+ * Original boilerplate styling preserved at footer.original.css.bak.
+ */
+
+footer {
+  background: #f4f4f4;
+  font-family: Avenir, 'Avenir Next', 'Helvetica Neue', Helvetica, Arial, sans-serif;
+  color: #333;
+  margin-top: 24px;
+}
+
+.te-footer__wrap {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 32px 16px 16px;
+}
+
+.te-footer__cols {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 32px;
+  padding-bottom: 24px;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.te-footer__col-title {
+  font-size: 14px;
+  font-weight: 700;
+  margin: 0 0 12px;
+  color: #222;
+}
+
+.te-footer__col-list {
+  list-style: none;
+  margin: 0 0 16px;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.te-footer__col-list a {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: #444;
+  text-decoration: none;
+  font-size: 13px;
+}
+
+.te-footer__col-list a:hover {
+  color: #0066a1;
+  text-decoration: underline;
+}
+
+.te-footer__col-icon {
+  font-size: 14px;
+  color: #e98300;
+}
+
+.te-footer__social {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-top: 8px;
+}
+
+.te-footer__social-label {
+  font-size: 13px;
+  font-weight: 600;
+  color: #333;
+}
+
+.te-footer__social-icons {
+  display: flex;
+  gap: 10px;
+}
+
+.te-footer__social-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 28px;
+  background: #e98300;
+  color: #fff;
+  border-radius: 4px;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+.te-footer__social-icon:hover {
+  background: #c46e00;
+}
+
+.te-footer__tagline {
+  padding: 16px 0;
+  font-size: 12px;
+  color: #555;
+  line-height: 1.5;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.te-footer__legal {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  padding: 12px 0;
+  font-size: 11px;
+  color: #666;
+  gap: 12px;
+}
+
+.te-footer__legal-links {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.te-footer__legal-links a {
+  color: #555;
+  text-decoration: none;
+}
+
+.te-footer__legal-links a:hover {
+  color: #0066a1;
+  text-decoration: underline;
+}
+
+.te-footer__legal-sep {
+  color: #ccc;
+  margin: 0 2px;
+}
+
+.te-footer__legal-copy {
+  font-weight: 500;
+}
