@@ -12,8 +12,9 @@ helix-importer-ui
 scripts/__dropins__/**/*.map
 .env
 
-# Claude / AI tooling — not for public repo
+# Claude / AI tooling and internal context — not for public repo
 .claude/
 CLAUDE.md
 AGENTS.md
 .mcp.json
+TE-CONTEXT.md
