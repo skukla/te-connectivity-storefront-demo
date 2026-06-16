@@ -22,6 +22,8 @@ npm install
 npm start
 ```
 
+`npm start` proxies non-local content from `main--aem-boilerplate-commerce--hlxsites.aem.page` (the upstream boilerplate's AEM Live content). This is hardcoded in the `start` script so the home page renders correctly without a da.live setup. The demo pages at `/drafts/` are served from local HTML files and do not use the proxy.
+
 Then open:
 
 | Page | URL |
